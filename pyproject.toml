@@ -1,0 +1,7 @@
+[project]
+name = "procwatch-pid"
+version = "0.1.0"
+description = "Restart a command when its PID file goes stale."
+authors = [{ name = "Felix Meijer" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
